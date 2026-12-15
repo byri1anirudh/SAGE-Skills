@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0e7490;
+  --primary-dark: #0b5a70;
+  --primary-light: #ddf3f7;
+  --green: #58cc02;
+  --green-dark: #46a302;
+  --green-light: #d7ffb8;
+  --red: #ff4b4b;
+  --red-dark: #d93a3a;
+  --red-light: #ffdfe0;
+  --orange: #ff9600;
+  --orange-dark: #d97f00;
+  --yellow: #ffc800;
+  --yellow-dark: #e0a800;
+  --blue: #1cb0f6;
+  --blue-dark: #1899d6;
+  --ink: #2f2f3a;
+  --muted: #7a7a8c;
+  --line: #e1e9eb;
+  --soft: #f1f7f8;
+  --bg: #ffffff;
+  --peacock: #1f6fd6;
+  --feather: #14946a;
+  --gold: #f5b400;
+  --radius: 16px;
+  --background: #f5fbfb;
+  --foreground: #2f2f3a;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+  --color-green: var(--green);
+  --color-green-dark: var(--green-dark);
+  --color-green-light: var(--green-light);
+  --color-red: var(--red);
+  --color-red-dark: var(--red-dark);
+  --color-red-light: var(--red-light);
+  --color-orange: var(--orange);
+  --color-orange-dark: var(--orange-dark);
+  --color-yellow: var(--yellow);
+  --color-yellow-dark: var(--yellow-dark);
+  --color-blue: var(--blue);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-peacock: var(--peacock);
+  --color-feather: var(--feather);
+  --color-gold: var(--gold);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-nunito), ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --radius-chunky: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 20%, #ddf3f2 0, transparent 40%),
+    radial-gradient(circle at 85% 80%, #fff1dc 0, transparent 40%),
+    #f5fbfb;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 900;
+  font-size: 16px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--primary-dark);
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s, filter 0.15s;
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 transparent;
+}
+
+.btn:disabled {
+  background: #e5e5e5;
+  color: #afafaf;
+  box-shadow: 0 4px 0 #cfcfcf;
+  cursor: not-allowed;
+}
+
+.btn.green {
+  background: var(--green);
+  box-shadow: 0 4px 0 var(--green-dark);
+}
+
+.btn.red {
+  background: var(--red);
+  box-shadow: 0 4px 0 var(--red-dark);
+}
+
+.btn.ghost {
+  background: #fff;
+  color: var(--primary);
+  box-shadow: 0 4px 0 var(--line);
+  border: 2px solid var(--line);
+}
+
+.swatch {
+  border-radius: 16px;
+  min-height: 84px;
+  padding: 12px;
+  font-weight: 800;
+  border: 2px solid rgba(0, 0, 0, 0.04);
+}

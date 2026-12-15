@@ -1,0 +1,132 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Local SQLite models. Production uses schema.postgresql.prisma and prisma/migrations. See DEPLOY.md.
+
+model User {
+  id              String    @id @default(cuid())
+  email           String    @unique
+  passwordHash    String
+  name            String    @default("")
+  goal            String    @default("")
+  dailyGoalMin    Int       @default(10)
+  xp              Int       @default(0)
+  weeklyXp        Int       @default(0)
+  weekKey         String    @default("")
+  streak          Int       @default(0)
+  lastActive      String?
+  hearts          Int       @default(5)
+  heartsUpdatedAt DateTime  @default(now())
+  perfectCount    Int       @default(0)
+  sound           Boolean   @default(true)
+  ageConfirmed    Boolean   @default(false)
+  dailyDate       String?
+  dailyXp         Int       @default(0)
+  challengeDate   String?
+  createdAt       DateTime  @default(now())
+  tokens          RefreshToken[]
+  completions     Completion[]
+  mistakes        Mistake[]
+  events          XpEvent[]
+  briefs          BriefSubmission[]
+  sessions        LessonSessionRow[]
+  replays         Replay[]
+  certificates    Certificate[]
+}
+
+model RefreshToken {
+  id           String    @id @default(cuid())
+  userId       String
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash    String    @unique
+  expiresAt    DateTime
+  revokedAt    DateTime?
+  replacedById String?
+  createdAt    DateTime  @default(now())
+
+  @@index([userId])
+}
+
+model Completion {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lessonId  String
+  createdAt DateTime @default(now())
+
+  @@unique([userId, lessonId])
+}
+
+model Mistake {
+  id         String @id @default(cuid())
+  userId     String
+  user       User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exerciseId String
+
+  @@unique([userId, exerciseId])
+}
+
+model XpEvent {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amount         Int
+  reason         String
+  sourceId       String?
+  idempotencyKey String   @unique
+  createdAt      DateTime @default(now())
+
+  @@index([userId])
+}
+
+model Replay {
+  id       String @id @default(cuid())
+  userId   String
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lessonId String
+  day      String
+  count    Int    @default(0)
+
+  @@unique([userId, lessonId, day])
+}
+
+model LessonSessionRow {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  state     String
+  done      Boolean  @default(false)
+  result    String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model BriefSubmission {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  briefId   String
+  title     String
+  score     Int
+  payload   String
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model Certificate {
+  id       String   @id @default(cuid())
+  code     String   @unique
+  userId   String
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title    String
+  issuedAt DateTime @default(now())
+}

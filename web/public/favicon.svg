@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>SkillSetu by SES Academy</title>
+<rect width="64" height="64" rx="16" fill="#0E7490"/>
+<path d="M32 58c-1.4-9-1.2-19 1-28" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M33.5 5c14 8.5 17 27 1.6 38C20 33.6 19.4 15 33.5 5z" fill="#14946A"/>
+<path d="M33.5 9c10.4 7.2 12.4 22 1.2 30-11-7.8-11.4-22.6-1.2-30z" fill="#3CCB8E"/>
+<ellipse cx="34" cy="23.5" rx="8.6" ry="10" fill="#F5B400"/>
+<ellipse cx="34" cy="24.3" rx="6.2" ry="7.4" fill="#11B5C6"/>
+<ellipse cx="34" cy="25" rx="3.4" ry="4.3" fill="#1B2D78"/>
+</svg>
