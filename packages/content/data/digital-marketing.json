@@ -1,0 +1,830 @@
+{
+  "id": "digital-marketing",
+  "version": "1.0.0",
+  "locale": "en-IN",
+  "name": "Digital Marketing",
+  "description": "SEO, social media, ads, email and analytics",
+  "skills": [
+    {
+      "id": "dm",
+      "name": "Digital Marketing",
+      "desc": "SEO, social media, ads, email & analytics",
+      "color": "#0E7490",
+      "icon": "megaphone",
+      "active": true
+    },
+    {
+      "id": "code",
+      "name": "Coding",
+      "desc": "HTML, Python & more",
+      "color": "#1CB0F6",
+      "icon": "code",
+      "active": false
+    },
+    {
+      "id": "design",
+      "name": "Graphic Design",
+      "desc": "Canva, Figma & visual basics",
+      "color": "#FF6FB1",
+      "icon": "palette",
+      "active": false
+    },
+    {
+      "id": "english",
+      "name": "Spoken English",
+      "desc": "Interview & workplace English",
+      "color": "#FF9600",
+      "icon": "chat",
+      "active": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "career",
+      "label": "Start a marketing career",
+      "emoji": "💼"
+    },
+    {
+      "id": "business",
+      "label": "Grow my own business",
+      "emoji": "🏪"
+    },
+    {
+      "id": "freelance",
+      "label": "Freelance for clients",
+      "emoji": "💻"
+    },
+    {
+      "id": "upskill",
+      "label": "Upskill in my current job",
+      "emoji": "📈"
+    },
+    {
+      "id": "curious",
+      "label": "Just curious",
+      "emoji": "✨"
+    }
+  ],
+  "dailyGoals": [
+    {
+      "min": 5,
+      "label": "Casual",
+      "xp": 10
+    },
+    {
+      "min": 10,
+      "label": "Regular",
+      "xp": 20
+    },
+    {
+      "min": 15,
+      "label": "Serious",
+      "xp": 30
+    },
+    {
+      "min": 20,
+      "label": "Intense",
+      "xp": 50
+    }
+  ],
+  "flagship": [
+    {
+      "id": "f-ctr",
+      "type": "mcq",
+      "prompt": "What does CTR stand for?",
+      "options": [
+        "Click-Through Rate",
+        "Cost To Reach",
+        "Customer Traffic Ratio",
+        "Content Tracking Report"
+      ],
+      "answer": 0,
+      "explain": "CTR = clicks ÷ impressions × 100. If 1,000 people see your ad and 25 click it, your CTR is 2.5%."
+    },
+    {
+      "id": "f-conv",
+      "type": "fill",
+      "prompt": "Tap the word that completes the sentence.",
+      "before": "The",
+      "after": "is the percentage of visitors who complete a goal, like buying or signing up.",
+      "chips": [
+        "bounce rate",
+        "conversion rate",
+        "impression",
+        "reach"
+      ],
+      "answer": "conversion rate",
+      "explain": "Conversion rate = conversions ÷ visitors × 100. 40 sign-ups from 1,000 visitors = 4% conversion rate."
+    },
+    {
+      "id": "f-aida",
+      "type": "order",
+      "prompt": "Put the AIDA funnel stages in order — from first contact to purchase.",
+      "items": [
+        "Awareness",
+        "Interest",
+        "Desire",
+        "Action"
+      ],
+      "explain": "AIDA = Awareness → Interest → Desire → Action. Match content to each stage: Reels for awareness, how-to posts for interest, testimonials for desire, an offer for action."
+    },
+    {
+      "id": "f-spot",
+      "type": "spot",
+      "prompt": "Spot the mistake in this Instagram post for a Chennai bakery.",
+      "correct": "caption",
+      "hotspots": {
+        "photo": "Product photo",
+        "headline": "Offer text",
+        "caption": "Caption link",
+        "tags": "Hashtags",
+        "cta": "Order button"
+      },
+      "answerLabel": "The link in the caption",
+      "explain": "Links in normal Instagram captions are not clickable. Put the link in your bio, use a link sticker in Stories, or use the ad's call-to-action button."
+    },
+    {
+      "id": "f-headline",
+      "type": "headline",
+      "prompt": "Write a Google Ads headline for SES Academy's Digital Marketing course in Chennai.",
+      "keywords": [
+        "marketing",
+        "course",
+        "seo",
+        "digital"
+      ],
+      "max": 30,
+      "example": "Digital Marketing Course",
+      "domain": "sesacademy.in/digital-marketing",
+      "brand": "SES Academy",
+      "desc": "Hands-on training with live projects, certificates and placement support.",
+      "explain": "Responsive search ad headlines allow max 30 characters. Google doesn't allow exclamation marks in headlines or gimmicky ALL CAPS, and using your keyword makes the ad more relevant."
+    },
+    {
+      "id": "f-meta",
+      "type": "meta",
+      "prompt": "Write an SEO title tag for the course page. Target keyword: \"digital marketing course\".",
+      "keyword": "digital marketing course",
+      "url": "sesacademy.in › courses › digital-marketing",
+      "example": "Digital Marketing Course in Chennai | SES Academy",
+      "brand": "SES Academy",
+      "desc": "Learn SEO, social media, Google Ads and analytics with live projects. Weekend & online batches available.",
+      "explain": "Google usually shows about 50–60 characters (≈600 pixels) of a title before cutting it with \"…\". Put the main keyword near the start and your brand at the end."
+    }
+  ],
+  "pools": {
+    "basics": [
+      {
+        "id": "b1",
+        "type": "mcq",
+        "prompt": "Which of these is \"owned media\"?",
+        "options": [
+          "Your brand's website",
+          "A newspaper review of your product",
+          "A paid Instagram ad",
+          "A customer's post about you"
+        ],
+        "answer": 0,
+        "explain": "Owned media = channels you control (website, blog, email list). Paid = ads. Earned = press, shares and reviews."
+      },
+      {
+        "id": "b2",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "A semi-fictional profile of your ideal customer is called a buyer",
+        "after": ".",
+        "chips": [
+          "funnel",
+          "persona",
+          "journey",
+          "budget"
+        ],
+        "answer": "persona",
+        "explain": "A buyer persona describes your ideal customer: age, job, goals, problems and where they spend time online."
+      },
+      {
+        "id": "b3",
+        "type": "mcq",
+        "prompt": "What does ROI stand for?",
+        "options": [
+          "Rate of Interest",
+          "Return on Investment",
+          "Reach of Influencers",
+          "Revenue over Impressions"
+        ],
+        "answer": 1,
+        "explain": "ROI = (gain − cost) ÷ cost × 100. If a ₹10,000 campaign brings in ₹15,000 of gross profit, ROI = (15,000 − 10,000) ÷ 10,000 = 50%."
+      },
+      {
+        "id": "b4",
+        "type": "mcq",
+        "prompt": "Which metric counts how many times your ad was displayed?",
+        "options": [
+          "Clicks",
+          "Conversions",
+          "Impressions",
+          "Sessions"
+        ],
+        "answer": 2,
+        "explain": "Impressions count every display. Reach counts unique people — one person can create several impressions."
+      },
+      {
+        "id": "b5",
+        "type": "order",
+        "prompt": "Order the stages of the customer journey.",
+        "items": [
+          "Awareness",
+          "Consideration",
+          "Purchase",
+          "Retention",
+          "Advocacy"
+        ],
+        "explain": "People discover you, compare options, buy, keep buying (retention) and finally recommend you (advocacy)."
+      },
+      {
+        "id": "b6",
+        "type": "mcq",
+        "prompt": "A \"target audience\" is…",
+        "options": [
+          "Everyone on the internet",
+          "The specific group most likely to buy from you",
+          "Only your existing customers",
+          "Your competitor's followers"
+        ],
+        "answer": 1,
+        "explain": "Marketing to a clear, specific audience makes your message sharper and your budget go further."
+      }
+    ],
+    "seo": [
+      {
+        "id": "s1",
+        "type": "mcq",
+        "prompt": "What does SEO stand for?",
+        "options": [
+          "Search Engine Optimisation",
+          "Social Engagement Online",
+          "Sales Efficiency Operations",
+          "Site Error Output"
+        ],
+        "answer": 0,
+        "explain": "SEO is improving your website so it ranks higher in unpaid (organic) search results."
+      },
+      {
+        "id": "s2",
+        "type": "mcq",
+        "prompt": "Which is a long-tail keyword?",
+        "options": [
+          "marketing",
+          "course",
+          "best digital marketing course in Chennai for beginners",
+          "SEO"
+        ],
+        "answer": 2,
+        "explain": "Long-tail keywords are longer and more specific. They get fewer searches but usually convert better and are easier to rank for."
+      },
+      {
+        "id": "s3",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "Links from other websites pointing to yours are called",
+        "after": ".",
+        "chips": [
+          "sitelinks",
+          "hashtags",
+          "backlinks",
+          "cookies"
+        ],
+        "answer": "backlinks",
+        "explain": "Backlinks from relevant, trusted sites are a strong signal to Google that your page is useful."
+      },
+      {
+        "id": "s4",
+        "type": "meta",
+        "prompt": "Write an SEO title for a bakery page. Target keyword: \"eggless cakes\".",
+        "keyword": "eggless cakes",
+        "url": "chennaibakes.in › eggless-cakes",
+        "example": "Eggless Cakes in Chennai | Chennai Bakes",
+        "brand": "Chennai Bakes",
+        "desc": "Order fresh eggless birthday and custom cakes in Chennai with same-day delivery.",
+        "explain": "Keep titles around 50–60 characters, lead with the keyword and make it clickable for humans, not just search engines."
+      },
+      {
+        "id": "s5",
+        "type": "mcq",
+        "prompt": "Where does a meta description usually appear?",
+        "options": [
+          "In the browser tab",
+          "Under the title in search results",
+          "In the page footer",
+          "In the URL"
+        ],
+        "answer": 1,
+        "explain": "It is the snippet under your title in Google. It is not a direct ranking factor, but a good one improves CTR. Google may sometimes rewrite it."
+      },
+      {
+        "id": "s6",
+        "type": "mcq",
+        "prompt": "What is image \"alt text\" used for?",
+        "options": [
+          "Making images load faster",
+          "Describing images for screen readers and search engines",
+          "Adding a watermark",
+          "Changing image colours"
+        ],
+        "answer": 1,
+        "explain": "Alt text makes images accessible to visually impaired users and helps Google understand what the image shows."
+      }
+    ],
+    "social": [
+      {
+        "id": "so1",
+        "type": "spot",
+        "prompt": "Spot the mistake in this Instagram post.",
+        "correct": "caption",
+        "hotspots": {
+          "photo": "Product photo",
+          "headline": "Offer text",
+          "caption": "Caption link",
+          "tags": "Hashtags",
+          "cta": "Order button"
+        },
+        "answerLabel": "The link in the caption",
+        "explain": "Caption links are not clickable on Instagram. Use link in bio, a Story link sticker or the ad's CTA button."
+      },
+      {
+        "id": "so2",
+        "type": "mcq",
+        "prompt": "Which metric best shows if your Reel is engaging?",
+        "options": [
+          "Follower count",
+          "Engagement rate",
+          "Number of hashtags",
+          "Video length"
+        ],
+        "answer": 1,
+        "explain": "Engagement rate = (likes + comments + shares + saves) ÷ reach (or followers) × 100. It shows how much people actually interact."
+      },
+      {
+        "id": "so3",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "A planned schedule of what you will post and when is a content",
+        "after": ".",
+        "chips": [
+          "calendar",
+          "funnel",
+          "pixel",
+          "audit"
+        ],
+        "answer": "calendar",
+        "explain": "A content calendar keeps posting consistent and lets you plan around festivals like Diwali or Pongal."
+      },
+      {
+        "id": "so4",
+        "type": "mcq",
+        "prompt": "Which platform is usually best for B2B lead generation?",
+        "options": [
+          "Snapchat",
+          "LinkedIn",
+          "Pinterest",
+          "Twitch"
+        ],
+        "answer": 1,
+        "explain": "LinkedIn is where professionals and decision-makers spend time, so it works well for B2B."
+      },
+      {
+        "id": "so5",
+        "type": "order",
+        "prompt": "Order the steps to plan a social media campaign.",
+        "items": [
+          "Set a goal",
+          "Define the audience",
+          "Create content",
+          "Publish & measure"
+        ],
+        "explain": "Goal first (e.g. +30% orders), then who you're talking to, then content, then publish and track results."
+      },
+      {
+        "id": "so6",
+        "type": "mcq",
+        "prompt": "What is the main purpose of a hashtag?",
+        "options": [
+          "Making a post longer",
+          "Helping people discover posts on a topic",
+          "Hiding a post",
+          "Boosting a post for free to everyone"
+        ],
+        "answer": 1,
+        "explain": "Hashtags group posts by topic so interested people can find them. Use a few relevant ones, not 30 random ones."
+      }
+    ],
+    "ads": [
+      {
+        "id": "a1",
+        "type": "headline",
+        "prompt": "Write a Google Ads headline for a cake shop offering same-day delivery in Chennai.",
+        "keywords": [
+          "cake",
+          "cakes",
+          "delivery",
+          "bakery"
+        ],
+        "max": 30,
+        "example": "Same-Day Cake Delivery",
+        "domain": "chennaibakes.in/order",
+        "brand": "Chennai Bakes",
+        "desc": "Eggless & custom cakes baked fresh. Order online for same-day delivery in Chennai.",
+        "explain": "Max 30 characters, no exclamation marks, no gimmicky caps, and include what people search for."
+      },
+      {
+        "id": "a2",
+        "type": "mcq",
+        "prompt": "In a Google Search campaign with CPC bidding, you pay when…",
+        "options": [
+          "Your ad is shown",
+          "Someone clicks your ad",
+          "Someone buys",
+          "Someone scrolls past"
+        ],
+        "answer": 1,
+        "explain": "CPC = cost per click. You are charged when someone clicks, not when the ad is shown."
+      },
+      {
+        "id": "a3",
+        "type": "mcq",
+        "prompt": "Quality Score is based on expected CTR, ad relevance and…",
+        "options": [
+          "Landing page experience",
+          "Number of followers",
+          "Domain age",
+          "Daily budget"
+        ],
+        "answer": 0,
+        "explain": "A higher Quality Score (1–10) can lower your costs and improve your ad position."
+      },
+      {
+        "id": "a4",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "Keywords that stop your ad showing for certain searches are called",
+        "after": "keywords.",
+        "chips": [
+          "broad",
+          "negative",
+          "exact",
+          "phrase"
+        ],
+        "answer": "negative",
+        "explain": "E.g. a cake shop can add \"recipe\" as a negative keyword so its ads don't show for people searching \"cake recipe\"."
+      },
+      {
+        "id": "a5",
+        "type": "mcq",
+        "prompt": "Your ad got 2,000 impressions and 60 clicks. What is the CTR?",
+        "options": [
+          "0.3%",
+          "3%",
+          "30%",
+          "6%"
+        ],
+        "answer": 1,
+        "explain": "60 ÷ 2,000 × 100 = 3%."
+      },
+      {
+        "id": "a6",
+        "type": "mcq",
+        "prompt": "Max characters in a responsive search ad description?",
+        "options": [
+          "30",
+          "60",
+          "90",
+          "150"
+        ],
+        "answer": 2,
+        "explain": "Headlines: 30 characters (up to 15). Descriptions: 90 characters (up to 4)."
+      }
+    ],
+    "email": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "prompt": "What is the best way to grow an email list?",
+        "options": [
+          "Buy a list of emails",
+          "Offer something useful (like a free guide) for a sign-up",
+          "Add all your LinkedIn contacts",
+          "Copy emails from websites"
+        ],
+        "answer": 1,
+        "explain": "Permission-based lists perform far better. Bought or scraped lists hurt deliverability and break consent rules like India's DPDP Act."
+      },
+      {
+        "id": "e2",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "The percentage of recipients who open your email is the",
+        "after": "rate.",
+        "chips": [
+          "open",
+          "bounce",
+          "churn",
+          "reach"
+        ],
+        "answer": "open",
+        "explain": "Open rate = opens ÷ delivered × 100. Privacy features (like Apple Mail) can inflate it, so also watch click rate."
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "prompt": "A good email subject line is…",
+        "options": [
+          "ALL CAPS so it stands out",
+          "Clear, short and relevant",
+          "As long as possible",
+          "Misleading to boost opens"
+        ],
+        "answer": 1,
+        "explain": "Clear and specific wins. Spammy caps and misleading lines hurt trust and can land you in spam."
+      },
+      {
+        "id": "e4",
+        "type": "mcq",
+        "prompt": "Every marketing email should include…",
+        "options": [
+          "An easy way to unsubscribe",
+          "At least 10 images",
+          "A countdown timer",
+          "Your full price list"
+        ],
+        "answer": 0,
+        "explain": "A clear unsubscribe link is required by anti-spam rules and by Gmail/Yahoo bulk-sender guidelines."
+      },
+      {
+        "id": "e5",
+        "type": "order",
+        "prompt": "Order a 4-email welcome series.",
+        "items": [
+          "Welcome & thank you",
+          "Share your best content",
+          "Social proof (testimonials)",
+          "Special offer"
+        ],
+        "explain": "Build trust first, then give value and proof, and only then make an offer."
+      },
+      {
+        "id": "e6",
+        "type": "mcq",
+        "prompt": "What is an automated welcome series?",
+        "options": [
+          "Emails sent by hand every Monday",
+          "Emails sent automatically after someone signs up",
+          "A newsletter for staff",
+          "A list of new subscribers"
+        ],
+        "answer": 1,
+        "explain": "Automations send the right email at the right time — welcome emails get some of the highest open rates."
+      }
+    ],
+    "analytics": [
+      {
+        "id": "n1",
+        "type": "mcq",
+        "prompt": "What are UTM parameters?",
+        "options": [
+          "Tags added to a URL to track where traffic comes from",
+          "A type of Google Ads bid",
+          "Website security codes",
+          "Instagram filters"
+        ],
+        "answer": 0,
+        "explain": "e.g. ?utm_source=instagram&utm_medium=social&utm_campaign=diwali_sale tells GA4 exactly where a visit came from."
+      },
+      {
+        "id": "n2",
+        "type": "fill",
+        "prompt": "Tap the word that completes the sentence.",
+        "before": "In GA4, an action like a page view, click or purchase is recorded as an",
+        "after": ".",
+        "chips": [
+          "event",
+          "session",
+          "cookie",
+          "segment"
+        ],
+        "answer": "event",
+        "explain": "GA4 is event-based: page_view, scroll, click and purchase are all events."
+      },
+      {
+        "id": "n3",
+        "type": "mcq",
+        "prompt": "Which UTM parameter names the platform, like \"instagram\" or \"newsletter\"?",
+        "options": [
+          "utm_medium",
+          "utm_source",
+          "utm_campaign",
+          "utm_content"
+        ],
+        "answer": 1,
+        "explain": "source = where (instagram), medium = channel type (social, email, cpc), campaign = the campaign name."
+      },
+      {
+        "id": "n4",
+        "type": "mcq",
+        "prompt": "You spend ₹10,000 on ads and get 50 leads. What is the cost per lead?",
+        "options": [
+          "₹50",
+          "₹200",
+          "₹500",
+          "₹2,000"
+        ],
+        "answer": 1,
+        "explain": "₹10,000 ÷ 50 leads = ₹200 per lead."
+      },
+      {
+        "id": "n5",
+        "type": "mcq",
+        "prompt": "ROAS stands for…",
+        "options": [
+          "Rate of Ad Spend",
+          "Return on Ad Spend",
+          "Reach of All Socials",
+          "Revenue on Average Sale"
+        ],
+        "answer": 1,
+        "explain": "ROAS = revenue from ads ÷ ad spend. ₹40,000 revenue from ₹10,000 spend = 4x ROAS."
+      },
+      {
+        "id": "n6",
+        "type": "order",
+        "prompt": "Order the analytics improvement loop.",
+        "items": [
+          "Set goals",
+          "Track data",
+          "Analyse results",
+          "Optimise"
+        ],
+        "explain": "Decide what success looks like, measure it, learn from it, improve — and repeat."
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Marketing Basics",
+      "desc": "Funnels, audiences & key metrics",
+      "color": "#0E7490",
+      "shade": "#0B5A70",
+      "pool": "basics",
+      "lessons": [
+        "Quick Start: Core Skills",
+        "The Marketing Funnel",
+        "Know Your Audience",
+        "Key Metrics"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "SEO",
+      "desc": "Get found on Google for free",
+      "color": "#1CB0F6",
+      "shade": "#1899D6",
+      "pool": "seo",
+      "lessons": [
+        "How Search Works",
+        "Keyword Research",
+        "On-page SEO",
+        "Titles & Meta",
+        "Link Building"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Social Media",
+      "desc": "Instagram, Reels & content calendars",
+      "color": "#FF4FA3",
+      "shade": "#D63A85",
+      "pool": "social",
+      "lessons": [
+        "Choosing Platforms",
+        "Instagram Basics",
+        "Content Calendars",
+        "Reels & Short Video",
+        "Influencers"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Google Ads",
+      "desc": "Search ads, bidding & ad copy",
+      "color": "#FF9600",
+      "shade": "#D97F00",
+      "pool": "ads",
+      "lessons": [
+        "Search Ads 101",
+        "Bidding & CPC",
+        "Writing Ad Copy",
+        "Quality Score"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Email Marketing",
+      "desc": "Lists, subject lines & automation",
+      "color": "#8B5CF6",
+      "shade": "#6D28D9",
+      "pool": "email",
+      "lessons": [
+        "Building a List",
+        "Subject Lines",
+        "Automation",
+        "Deliverability"
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Analytics",
+      "desc": "GA4, UTMs & ROI",
+      "color": "#E0A800",
+      "shade": "#B88A00",
+      "pool": "analytics",
+      "lessons": [
+        "GA4 Basics",
+        "UTM Parameters",
+        "Conversion Tracking",
+        "Reporting"
+      ]
+    }
+  ],
+  "leagueSample": [
+    {
+      "name": "Aarav K.",
+      "xp": 412,
+      "color": "#FF9600"
+    },
+    {
+      "name": "Diya R.",
+      "xp": 388,
+      "color": "#1CB0F6"
+    },
+    {
+      "name": "Karthik M.",
+      "xp": 351,
+      "color": "#00B894"
+    },
+    {
+      "name": "Sneha P.",
+      "xp": 297,
+      "color": "#FF4FA3"
+    },
+    {
+      "name": "Rahul V.",
+      "xp": 260,
+      "color": "#0E7490"
+    },
+    {
+      "name": "Meera S.",
+      "xp": 214,
+      "color": "#E0A800"
+    },
+    {
+      "name": "Arjun T.",
+      "xp": 188,
+      "color": "#1CB0F6"
+    },
+    {
+      "name": "Fathima N.",
+      "xp": 152,
+      "color": "#FF4B4B"
+    },
+    {
+      "name": "Vikram J.",
+      "xp": 120,
+      "color": "#00B894"
+    },
+    {
+      "name": "Ananya G.",
+      "xp": 96,
+      "color": "#FF9600"
+    },
+    {
+      "name": "Rohan D.",
+      "xp": 71,
+      "color": "#0E7490"
+    },
+    {
+      "name": "Lakshmi B.",
+      "xp": 48,
+      "color": "#FF4FA3"
+    },
+    {
+      "name": "Imran A.",
+      "xp": 30,
+      "color": "#1CB0F6"
+    },
+    {
+      "name": "Pooja L.",
+      "xp": 12,
+      "color": "#E0A800"
+    }
+  ]
+}

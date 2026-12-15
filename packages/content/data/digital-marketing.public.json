@@ -1,0 +1,172 @@
+{
+  "id": "digital-marketing",
+  "version": "1.0.0",
+  "locale": "en-IN",
+  "name": "Digital Marketing",
+  "description": "SEO, social media, ads, email and analytics",
+  "skills": [
+    {
+      "id": "dm",
+      "name": "Digital Marketing",
+      "desc": "SEO, social media, ads, email & analytics",
+      "color": "#0E7490",
+      "icon": "megaphone",
+      "active": true
+    },
+    {
+      "id": "code",
+      "name": "Coding",
+      "desc": "HTML, Python & more",
+      "color": "#1CB0F6",
+      "icon": "code",
+      "active": false
+    },
+    {
+      "id": "design",
+      "name": "Graphic Design",
+      "desc": "Canva, Figma & visual basics",
+      "color": "#FF6FB1",
+      "icon": "palette",
+      "active": false
+    },
+    {
+      "id": "english",
+      "name": "Spoken English",
+      "desc": "Interview & workplace English",
+      "color": "#FF9600",
+      "icon": "chat",
+      "active": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "career",
+      "label": "Start a marketing career",
+      "emoji": "💼"
+    },
+    {
+      "id": "business",
+      "label": "Grow my own business",
+      "emoji": "🏪"
+    },
+    {
+      "id": "freelance",
+      "label": "Freelance for clients",
+      "emoji": "💻"
+    },
+    {
+      "id": "upskill",
+      "label": "Upskill in my current job",
+      "emoji": "📈"
+    },
+    {
+      "id": "curious",
+      "label": "Just curious",
+      "emoji": "✨"
+    }
+  ],
+  "dailyGoals": [
+    {
+      "min": 5,
+      "label": "Casual",
+      "xp": 10
+    },
+    {
+      "min": 10,
+      "label": "Regular",
+      "xp": 20
+    },
+    {
+      "min": 15,
+      "label": "Serious",
+      "xp": 30
+    },
+    {
+      "min": 20,
+      "label": "Intense",
+      "xp": 50
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "title": "Marketing Basics",
+      "desc": "Funnels, audiences & key metrics",
+      "color": "#0E7490",
+      "shade": "#0B5A70",
+      "lessons": [
+        "Quick Start: Core Skills",
+        "The Marketing Funnel",
+        "Know Your Audience",
+        "Key Metrics"
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "SEO",
+      "desc": "Get found on Google for free",
+      "color": "#1CB0F6",
+      "shade": "#1899D6",
+      "lessons": [
+        "How Search Works",
+        "Keyword Research",
+        "On-page SEO",
+        "Titles & Meta",
+        "Link Building"
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Social Media",
+      "desc": "Instagram, Reels & content calendars",
+      "color": "#FF4FA3",
+      "shade": "#D63A85",
+      "lessons": [
+        "Choosing Platforms",
+        "Instagram Basics",
+        "Content Calendars",
+        "Reels & Short Video",
+        "Influencers"
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Google Ads",
+      "desc": "Search ads, bidding & ad copy",
+      "color": "#FF9600",
+      "shade": "#D97F00",
+      "lessons": [
+        "Search Ads 101",
+        "Bidding & CPC",
+        "Writing Ad Copy",
+        "Quality Score"
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Email Marketing",
+      "desc": "Lists, subject lines & automation",
+      "color": "#8B5CF6",
+      "shade": "#6D28D9",
+      "lessons": [
+        "Building a List",
+        "Subject Lines",
+        "Automation",
+        "Deliverability"
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Analytics",
+      "desc": "GA4, UTMs & ROI",
+      "color": "#E0A800",
+      "shade": "#B88A00",
+      "lessons": [
+        "GA4 Basics",
+        "UTM Parameters",
+        "Conversion Tracking",
+        "Reporting"
+      ]
+    }
+  ]
+}

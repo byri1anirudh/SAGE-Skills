@@ -1,0 +1,14 @@
+{
+  "name": "@skillsetu/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./public": "./src/public.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"covered by @skillsetu/engine\""
+  }
+}
