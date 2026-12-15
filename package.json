@@ -1,0 +1,23 @@
+{
+  "name": "skillsetu",
+  "private": true,
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web": "pnpm --filter @skillsetu/web dev",
+    "dev:mobile": "pnpm --filter @skillsetu/mobile web",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:seed": "pnpm --filter @skillsetu/web db:seed",
+    "db:migrate": "pnpm --filter @skillsetu/web db:migrate"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "prisma", "@prisma/client", "@prisma/engines", "sharp", "unrs-resolver"]
+  }
+}
